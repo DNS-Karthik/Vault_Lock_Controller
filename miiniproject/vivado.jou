@@ -1,0 +1,17 @@
+#-----------------------------------------------------------
+# Vivado v2019.1 (64-bit)
+# SW Build 2552052 on Fri May 24 14:49:42 MDT 2019
+# IP Build 2548770 on Fri May 24 18:01:18 MDT 2019
+# Start of session at: Thu Jun 30 21:06:32 2022
+# Process ID: 21204
+# Current directory: D:/2nd year/2nd sem/DSD Lab/Mini-Project/miiniproject
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent1096 D:\2nd year\2nd sem\DSD Lab\Mini-Project\miiniproject\miiniproject.xpr
+# Log file: D:/2nd year/2nd sem/DSD Lab/Mini-Project/miiniproject/vivado.log
+# Journal file: D:/2nd year/2nd sem/DSD Lab/Mini-Project/miiniproject\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project {D:/2nd year/2nd sem/DSD Lab/Mini-Project/miiniproject/miiniproject.xpr}
+update_compile_order -fileset sources_1
+launch_simulation
+source sdl_tb.tcl
+close_sim

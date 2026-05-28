@@ -1,0 +1,7 @@
+Running: xsim.dir/sdl_verilog_behav/xsimk.exe -simmode gui -wdb sdl_verilog_behav.wdb -simrunnum 0 -socket 54820
+Design successfully loaded
+Design Loading Memory Usage: 6228 KB (Peak: 6228 KB)
+Design Loading CPU Usage: 62 ms
+Simulation completed
+Simulation Memory Usage: 6788 KB (Peak: 6788 KB)
+Simulation CPU Usage: 124 ms

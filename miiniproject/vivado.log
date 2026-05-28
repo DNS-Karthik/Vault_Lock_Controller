@@ -1,0 +1,87 @@
+#-----------------------------------------------------------
+# Vivado v2019.1 (64-bit)
+# SW Build 2552052 on Fri May 24 14:49:42 MDT 2019
+# IP Build 2548770 on Fri May 24 18:01:18 MDT 2019
+# Start of session at: Thu Jun 30 21:06:32 2022
+# Process ID: 21204
+# Current directory: D:/2nd year/2nd sem/DSD Lab/Mini-Project/miiniproject
+# Command line: vivado.exe -gui_launcher_event rodinguilauncherevent1096 D:\2nd year\2nd sem\DSD Lab\Mini-Project\miiniproject\miiniproject.xpr
+# Log file: D:/2nd year/2nd sem/DSD Lab/Mini-Project/miiniproject/vivado.log
+# Journal file: D:/2nd year/2nd sem/DSD Lab/Mini-Project/miiniproject\vivado.jou
+#-----------------------------------------------------------
+start_gui
+open_project {D:/2nd year/2nd sem/DSD Lab/Mini-Project/miiniproject/miiniproject.xpr}
+Scanning sources...
+Finished scanning sources
+INFO: [IP_Flow 19-234] Refreshing IP repositories
+INFO: [IP_Flow 19-1704] No user IP repositories specified
+INFO: [IP_Flow 19-2313] Loaded Vivado IP repository 'E:/Software/Vivado/2019.1/data/ip'.
+open_project: Time (s): cpu = 00:00:34 ; elapsed = 00:00:22 . Memory (MB): peak = 631.758 ; gain = 42.594
+update_compile_order -fileset sources_1
+launch_simulation
+INFO: [Vivado 12-5682] Launching behavioral simulation in 'D:/2nd year/2nd sem/DSD Lab/Mini-Project/miiniproject/miiniproject.sim/sim_1/behav/xsim'
+INFO: [SIM-utils-51] Simulation object is 'sim_1'
+INFO: [SIM-utils-54] Inspecting design source files for 'sdl_tb' in fileset 'sim_1'...
+INFO: [USF-XSim-97] Finding global include files...
+INFO: [USF-XSim-98] Fetching design files from 'sim_1'...
+INFO: [USF-XSim-2] XSim::Compile design
+INFO: [USF-XSim-61] Executing 'COMPILE and ANALYZE' step in 'D:/2nd year/2nd sem/DSD Lab/Mini-Project/miiniproject/miiniproject.sim/sim_1/behav/xsim'
+"xvlog --incr --relax -prj sdl_tb_vlog.prj"
+INFO: [VRFC 10-2263] Analyzing Verilog file "D:/2nd year/2nd sem/DSD Lab/Mini-Project/miiniproject/miiniproject.srcs/sim_1/new/sdl_tb.v" into library xil_defaultlib
+INFO: [VRFC 10-311] analyzing module sdl_tb
+run_program: Time (s): cpu = 00:00:01 ; elapsed = 00:00:11 . Memory (MB): peak = 661.621 ; gain = 0.000
+INFO: [USF-XSim-69] 'compile' step finished in '11' seconds
+INFO: [USF-XSim-3] XSim::Elaborate design
+INFO: [USF-XSim-61] Executing 'ELABORATE' step in 'D:/2nd year/2nd sem/DSD Lab/Mini-Project/miiniproject/miiniproject.sim/sim_1/behav/xsim'
+"xelab -wto 7c1b520a76e0495f82edd1f917690ea0 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot sdl_tb_behav xil_defaultlib.sdl_tb xil_defaultlib.glbl -log elaborate.log"
+Vivado Simulator 2019.1
+Copyright 1986-1999, 2001-2019 Xilinx, Inc. All Rights Reserved.
+Running: E:/Software/Vivado/2019.1/bin/unwrapped/win64.o/xelab.exe -wto 7c1b520a76e0495f82edd1f917690ea0 --incr --debug typical --relax --mt 2 -L xil_defaultlib -L unisims_ver -L unimacro_ver -L secureip --snapshot sdl_tb_behav xil_defaultlib.sdl_tb xil_defaultlib.glbl -log elaborate.log 
+Using 2 slave threads.
+Starting static elaboration
+Completed static elaboration
+Starting simulation data flow analysis
+Completed simulation data flow analysis
+Time Resolution for simulation is 1ps
+Compiling module xil_defaultlib.sdl_verilog
+Compiling module xil_defaultlib.sdl_tb
+Compiling module xil_defaultlib.glbl
+Built simulation snapshot sdl_tb_behav
+
+****** Webtalk v2019.1 (64-bit)
+  **** SW Build 2552052 on Fri May 24 14:49:42 MDT 2019
+  **** IP Build 2548770 on Fri May 24 18:01:18 MDT 2019
+    ** Copyright 1986-2019 Xilinx, Inc. All Rights Reserved.
+
+source D:/2nd -notrace
+couldn't read file "D:/2nd": permission denied
+INFO: [Common 17-206] Exiting Webtalk at Thu Jun 30 21:10:25 2022...
+run_program: Time (s): cpu = 00:00:02 ; elapsed = 00:00:26 . Memory (MB): peak = 661.621 ; gain = 0.000
+INFO: [USF-XSim-69] 'elaborate' step finished in '26' seconds
+INFO: [USF-XSim-4] XSim::Simulate design
+INFO: [USF-XSim-61] Executing 'SIMULATE' step in 'D:/2nd year/2nd sem/DSD Lab/Mini-Project/miiniproject/miiniproject.sim/sim_1/behav/xsim'
+INFO: [USF-XSim-98] *** Running xsim
+   with args "sdl_tb_behav -key {Behavioral:sim_1:Functional:sdl_tb} -tclbatch {sdl_tb.tcl} -log {simulate.log}"
+INFO: [USF-XSim-8] Loading simulator feature
+Vivado Simulator 2019.1
+Time resolution is 1 ps
+source sdl_tb.tcl
+# set curr_wave [current_wave_config]
+# if { [string length $curr_wave] == 0 } {
+#   if { [llength [get_objects]] > 0} {
+#     add_wave /
+#     set_property needs_save false [current_wave_config]
+#   } else {
+#      send_msg_id Add_Wave-1 WARNING "No top level signals found. Simulator will start without a wave window. If you want to open a wave window go to 'File->New Waveform Configuration' or type 'create_wave_config' in the TCL console."
+#   }
+# }
+# run 1000ns
+$finish called at time : 80 ns : File "D:/2nd year/2nd sem/DSD Lab/Mini-Project/miiniproject/miiniproject.srcs/sim_1/new/sdl_tb.v" Line 59
+xsim: Time (s): cpu = 00:00:12 ; elapsed = 00:00:13 . Memory (MB): peak = 679.746 ; gain = 13.859
+INFO: [USF-XSim-96] XSim completed. Design snapshot 'sdl_tb_behav' loaded.
+INFO: [USF-XSim-97] XSim simulation ran for 1000ns
+launch_simulation: Time (s): cpu = 00:00:17 ; elapsed = 00:00:53 . Memory (MB): peak = 679.746 ; gain = 18.125
+close_sim
+INFO: [Simtcl 6-16] Simulation closed
+exit
+INFO: [Common 17-206] Exiting Vivado at Thu Jun 30 21:13:24 2022...

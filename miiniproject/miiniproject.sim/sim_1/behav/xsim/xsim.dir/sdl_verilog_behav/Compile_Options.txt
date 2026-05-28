@@ -1,0 +1,1 @@
+-wto "7c1b520a76e0495f82edd1f917690ea0" --incr --debug "typical" --relax --mt "2" -L "xil_defaultlib" -L "unisims_ver" -L "unimacro_ver" -L "secureip" --snapshot "sdl_verilog_behav" "xil_defaultlib.sdl_verilog" "xil_defaultlib.glbl" -log "elaborate.log" 
